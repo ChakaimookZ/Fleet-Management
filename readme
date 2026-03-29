@@ -1,0 +1,14 @@
+Frontend (React + Tailwind + Lucide Icons): เพื่อความรวดเร็วในการพัฒนา (Rapid UI Development) ตามที่ Ticket สั่งว่ามีเวลาจำกัด และรองรับการทำ Responsive Dashboard ได้ดี
+
+Backend (Node.js + Express): เป็น Non-blocking I/O ที่จัดการ Request จำนวนมากจาก Dispatcher ได้แบบ Real-time
+
+Database (MySQL): เพื่อรองรับการทำ Transaction ที่เข้มงวดสำหรับการอัปเดตเลขไมล์อัตโนมัติ (mileage update) และการสร้าง maintenance record
+
+Security (JWT + Bcrypt): เพื่อความปลอดภัยตามมาตรฐาน โดย Password ห้ามเก็บเป็น Plaintext
+
+สรุปสิ่งที่คุณทำไปทั้งหมด (ตาม Requirement)
+Authentication: ระบบ Login พร้อม JWT และ Refresh Token ครบถ้วน 
+Operations: จัดการรถ, คนขับ และ Trip แบบ 3 ขั้นตอน 
+Logic: ระบบตรวจสอบเลขไมล์และส่งซ่อมรถอัตโนมัติใน Transaction เดียวกัน 
+UI/UX: Dashboard พร้อมกราฟ และ Trip Tracker ที่เป็น Visual Timeline พร้อมระบบสุ่ม Error 
+Security & Audit: การ Hash รหัสผ่านด้วย bcrypt และระบบบันทึก Audit Logs ที่ลบไม่ได้ 
